@@ -1,0 +1,11 @@
+OUTPUT: 32767
+OUTPUT: -32768
+OUTPUT: -1
+OUTPUT: -2
+OUTPUT: -2
+========== FINAL STATE ==========
+Status : HALTED (steps=12)
+PC : 12
+FLAGS : ZF=0 NF=0
+REG : R0=0 R1=32767 R2=-32768 R3=-2 R4=-2 R5=0
+MEM : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2

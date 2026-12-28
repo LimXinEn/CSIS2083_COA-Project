@@ -1,0 +1,23 @@
+[Step 1] PC=0 | LOAD R1, 10
+  R1: 0 -> 10
+  PC: 0 -> 1
+[Step 2] PC=1 | LOAD R2, 20
+  R2: 0 -> 20
+  PC: 1 -> 2
+[Step 3] PC=2 | ADD R3, R1, R2
+  R3: 0 -> 30
+  PC: 2 -> 3
+[Step 4] PC=3 | STORE [5], R3
+  MEM[5]: 0 -> 30
+  PC: 3 -> 4
+[Step 5] PC=4 | OUTPUT R3
+  OUTPUT: 30
+  PC: 4 -> 5
+[Step 6] PC=5 | HALT
+  PC: 5 -> 6
+========== FINAL STATE ==========
+Status : HALTED (steps=6)
+PC : 6
+FLAGS : ZF=0 NF=0
+REG : R0=0 R1=10 R2=20 R3=30 R4=0 R5=0
+MEM : 0 0 0 0 0 30 0 0 0 0 0 0 0 0 0 0

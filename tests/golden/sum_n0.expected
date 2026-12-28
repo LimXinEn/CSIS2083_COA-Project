@@ -1,0 +1,7 @@
+OUTPUT: 0
+========== FINAL STATE ==========
+Status : HALTED (steps=11)
+PC : 14
+FLAGS : ZF=1 NF=0
+REG : R0=0 R1=0 R2=0 R3=0 R4=0 R5=0
+MEM : 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

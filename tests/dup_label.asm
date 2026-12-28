@@ -1,0 +1,3 @@
+A: HALT
+LOAD R1, 1
+A: HALT

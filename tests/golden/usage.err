@@ -1,0 +1,1 @@
+Usage: java -cp out simulator.Main <file.asm> [--quiet]
